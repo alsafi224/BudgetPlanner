@@ -1,0 +1,27 @@
+﻿<Application x:Class="BudgetPlanner.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:BudgetPlanner"
+             xmlns:vm="clr-namespace:BudgetPlanner.ViewModels"
+             xmlns:views="clr-namespace:BudgetPlanner.Views">
+    <Application.Resources>
+        
+        <!-- DataTemplates for View Navigation -->
+        <DataTemplate DataType="{x:Type vm:DashboardViewModel}">
+            <views:DashboardView />
+        </DataTemplate>
+        
+        <DataTemplate DataType="{x:Type vm:TransactionsViewModel}">
+            <views:TransactionsView />
+        </DataTemplate>
+        
+        <DataTemplate DataType="{x:Type vm:SettingsViewModel}">
+            <views:SettingsView />
+        </DataTemplate>
+        
+        <DataTemplate DataType="{x:Type vm:AbsenceViewModel}">
+            <views:AbsenceView />
+        </DataTemplate>
+        
+    </Application.Resources>
+</Application>
